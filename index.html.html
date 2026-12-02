@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vineet — Student and aspiring developer learning Python, JavaScript, web development and cloud fundamentals." />
+  <title>Vineet | Student & Aspiring Developer</title>
+  <style>
+    :root{--blue:#2563eb;--navy:#10213d;--muted:#64748b;--line:#e5eaf2;--bg:#f7f9fc;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--navy);background:var(--bg);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#ffffffeb;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:1.25rem;letter-spacing:-.04em}.brand span{color:var(--blue)}.links{display:flex;gap:26px;color:#475569;font-size:.92rem}.links a:hover{color:var(--blue)}
+    .hero{padding:105px 0 90px;background:radial-gradient(circle at 80% 15%,#dbeafe 0,transparent 28%),linear-gradient(135deg,#fff 0%,#f4f8ff 100%)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #bfdbfe;background:#eff6ff;border-radius:99px;color:#1d4ed8;font-size:.83rem;font-weight:650}.dot{width:8px;height:8px;border-radius:50%;background:#22c55e}
+    h1{font-size:clamp(2.8rem,7vw,5.3rem);line-height:1.04;letter-spacing:-.065em;margin:24px 0 18px;max-width:780px}h1 span{color:var(--blue)}.lead{font-size:1.15rem;color:var(--muted);max-width:650px;margin:0 0 30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:650;border:1px solid var(--line);background:#fff}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 20px #2563eb2b}.btn:hover{transform:translateY(-2px);transition:.2s}
+    section{padding:78px 0}.section-tag{color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:.15em;font-weight:800}.section-title{font-size:2rem;letter-spacing:-.04em;margin:7px 0 12px}.section-intro{color:var(--muted);max-width:650px;margin:0 0 30px}
+    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:stretch}.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:27px;box-shadow:0 8px 30px #0f172a08}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:18px;border-radius:13px;background:#f5f8ff}.fact strong{display:block;font-size:1.3rem;color:var(--blue)}.fact span{font-size:.85rem;color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px}.skill b{display:block;margin-bottom:5px}.skill small{color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.project-top{height:110px;border-radius:11px;background:linear-gradient(135deg,#dbeafe,#eff6ff);display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:2rem;margin-bottom:18px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:.93rem}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}.chip{font-size:.75rem;padding:5px 9px;background:#eff6ff;color:#1d4ed8;border-radius:99px}
+    .learning{display:flex;gap:16px;align-items:flex-start}.learning-mark{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:#eff6ff;color:var(--blue);display:grid;place-items:center;font-weight:800}.learning p{margin:3px 0 0;color:var(--muted)}
+    .contact{background:var(--navy);color:#fff;border-radius:22px;padding:42px}.contact p{color:#cbd5e1;max-width:570px}.contact .btn{margin-top:10px}.contact .btn.primary{background:#fff;color:var(--navy);border-color:#fff;box-shadow:none}
+    footer{padding:25px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.links{gap:13px;font-size:.8rem}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.hero{padding:75px 0}.contact{padding:28px}}
+    @media(max-width:420px){.links a:nth-child(2),.links a:nth-child(3){display:none}.skills{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="#home">Vineet<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap">
+      <div class="eyebrow"><span class="dot"></span> Learning, building, improving</div>
+      <h1>Hi, I'm Vineet.<br><span>Student & Aspiring Developer.</span></h1>
+      <p class="lead">I enjoy solving problems, learning new technologies, and turning ideas into simple, useful digital experiences.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work&nbsp; ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div></section>
+
+    <section id="about"><div class="wrap"><div class="section-tag">A little about me</div><h2 class="section-title">Curious by nature. Building step by step.</h2>
+      <div class="about-grid"><div class="panel"><p>I'm a student and aspiring developer focused on strengthening my programming fundamentals and web development skills. I like learning by doing—practising coding problems, exploring how websites work, and creating content around interesting topics. I'm currently growing my skills in Python, JavaScript, HTML and CSS, while also learning cloud concepts.</p></div>
+      <div class="facts"><div class="fact"><strong>4+</strong><span>Areas I'm exploring</span></div><div class="fact"><strong>Build</strong><span>Learn by doing</span></div><div class="fact"><strong>Python</strong><span>Logic & problem solving</span></div><div class="fact"><strong>Web</strong><span>Frontend fundamentals</span></div></div></div>
+    </div></section>
+
+    <section id="skills" style="background:#fff"><div class="wrap"><div class="section-tag">What I'm learning</div><h2 class="section-title">Skills & technologies</h2><p class="section-intro">A growing toolkit. I'm continuously practising and improving these skills.</p>
+      <div class="skills"><div class="skill"><b>Python</b><small>Programming fundamentals, loops, lists, dictionaries</small></div><div class="skill"><b>JavaScript</b><small>Core concepts and logic building</small></div><div class="skill"><b>HTML & CSS</b><small>Page structure, styling and responsive layouts</small></div><div class="skill"><b>Azure</b><small>Cloud fundamentals and AZ-900 preparation</small></div></div>
+    </div></section>
+
+    <section id="projects"><div class="wrap"><div class="section-tag">Selected work</div><h2 class="section-title">Projects & practice</h2><p class="section-intro">A snapshot of what I'm working on and exploring. More projects will be added as I build them.</p>
+      <div class="projects">
+        <article class="card"><div class="project-top">&lt;/&gt;</div><h3>Personal Portfolio</h3><p>A responsive personal website to introduce myself, highlight my learning journey, and share future projects.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Responsive design</span></div></article>
+        <article class="card"><div class="project-top">Py</div><h3>Python Logic Practice</h3><p>A collection of programming exercises focused on loops, conditions, number problems, strings and data structures.</p><div class="chips"><span class="chip">Python</span><span class="chip">Problem solving</span></div></article>
+        <article class="card"><div class="project-top">▶</div><h3>Interesting Facts Shorts</h3><p>A YouTube Shorts concept exploring curious facts and documentary-style storytelling in short-form videos.</p><div class="chips"><span class="chip">Research</span><span class="chip">Storytelling</span><span class="chip">Video content</span></div></article>
+      </div>
+    </div></section>
+
+    <section style="background:#fff"><div class="wrap"><div class="section-tag">Currently focused on</div><h2 class="section-title">My learning journey</h2><div class="panel learning"><div class="learning-mark">↗</div><div><b>Growing one project at a time</b><p>Improving Python problem-solving, learning JavaScript and frontend development, and preparing for the Microsoft Azure Fundamentals (AZ-900) certification.</p></div></div></div></section>
+
+    <section id="contact"><div class="wrap"><div class="contact"><div class="section-tag" style="color:#93c5fd">Let's connect</div><h2 class="section-title" style="color:#fff">Have an idea or opportunity?</h2><p>I'm open to learning, collaborating on beginner-friendly projects, and connecting with other people who enjoy technology.</p><a class="btn primary" href="mailto:your.email@example.com">Email me&nbsp; ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Vineet. Built with curiosity.</span><span>Student & Aspiring Developer</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
